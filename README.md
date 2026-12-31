@@ -1,6 +1,6 @@
 <img src="./assets/skyline.webp" alt="Rishabh Raj — Software Engineer" width="100%" />
 
-I’m a software engineer with a background in [machine learning](https://github.com/rishabhraj1572/EMP_MOT_Prediction_Model) and data engineering. I build Android apps, write tools in Python, and contribute to Kubernetes in Go.
+I’m a software engineer. I build Android apps, write tools in Python, and contribute to Kubernetes in Go.
 
 
 ## Open source
